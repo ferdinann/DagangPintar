@@ -1,0 +1,8 @@
+{
+  "name": "DagangPintar AI",
+  "description": "Co-Pilot Analisis Sentimen & Tren Stok berbasis AI untuk merchant Live Commerce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
