@@ -23,9 +23,6 @@ export function ProductTable({ products }: ProductTableProps) {
     <div className="h-full bg-white rounded-2xl shadow-sm border border-slate-200 flex flex-col overflow-hidden">
       <div className="p-6 border-b border-slate-100 flex items-center justify-between shrink-0">
         <h3 className="font-bold text-slate-800">Analisis Tren Produk</h3>
-        <button className="text-xs font-bold text-indigo-600 border border-indigo-200 px-3 py-1 rounded-lg hover:bg-indigo-50">
-          Ekspor JSON
-        </button>
       </div>
       <div className="flex-1 overflow-x-auto">
         <table className="w-full text-left min-w-[600px]">
